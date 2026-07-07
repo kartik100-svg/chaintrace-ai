@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background:
+    radial-gradient(ellipse 1200px 800px at 15% -10%, rgba(34,199,224,0.06), transparent 60%),
+    radial-gradient(ellipse 1000px 700px at 100% 10%, rgba(155,124,240,0.05), transparent 60%),
+    #080B10;
+}
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #1E2733; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #4C5768; }
+
+::selection { background: #0E5A66; color: #DCE4EC; }
+
+/* Small helpers that are painful to express as pure Tailwind utility strings */
+.scrollbar-thin::-webkit-scrollbar { width: 6px; height: 6px; }
+
+@layer components {
+  .badge-dot {
+    @apply w-1.5 h-1.5 rounded-full bg-red shadow-[0_0_6px_#F04B4B];
+  }
+}
